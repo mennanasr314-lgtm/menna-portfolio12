@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Menna Nasr - Web Designer and Front-End Developer Portfolio">
+  <title>Menna Nasr | Web Designer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">Menna<span>.</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-contact">Contact Me</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div class="hero-text reveal">
+          <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+
+          <h1>
+            Hello, I'm <span>Menna Nasr</span>
+          </h1>
+
+          <h2 class="job-title">
+            I'm a <span id="typedRole"></span><span class="cursor">|</span>
+          </h2>
+
+          <p class="hero-description">
+            I create modern, responsive and user-friendly websites
+            that turn ideas into meaningful digital experiences.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn primary-btn">Explore My Work</a>
+            <a href="#contact" class="btn secondary-btn">Let's Talk</a>
+          </div>
+
+          <div class="social-text">
+            <span>Based in Egypt</span>
+            <span class="dot"></span>
+            <span>Available for Projects</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="visual-circle">
+            
+            <div class="circle-inner">
+    <img src="rahf111111.jpeg" alt="Menna Nasr">
+</div>  
+            
+          </div>
+          <div class="floating-card card-one">HTML & CSS</div>
+          <div class="floating-card card-two">JavaScript</div>
+          <div class="floating-card card-three">Creative Ideas ✦</div>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <span>SCROLL TO EXPLORE</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section container" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
+      </div>
+
+      <div class="about-photo">
+    <img src="rahf111111.jpeg" alt="Menna Nasr">
+</div>
+
+        <div class="about-text">
+          <h3>Creating digital experiences with purpose.</h3>
+          <p>
+            I'm Menna Nasr, a Web Designer and Front-End Developer
+            passionate about building attractive and functional websites.
+            I focus on clean code, thoughtful layouts and responsive
+            experiences that work smoothly across different devices.
+          </p>
+          <p>
+            I enjoy transforming ideas into websites that communicate
+            clearly, look professional and help businesses build
+            their online presence.
+          </p>
+          <a href="#contact" class="text-link">Let's work together →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">WHAT I DO</p>
+          <h2>My <span>Services</span></h2>
+          <p class="section-subtitle">
+            Practical web solutions designed to bring your ideas online.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon">01</div>
+            <h3>Website Design</h3>
+            <p>
+              Building clean and attractive website layouts
+              that present your brand professionally.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">02</div>
+            <h3>Front-End Development</h3>
+            <p>
+              Turning website designs into interactive pages
+              using modern front-end technologies.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">03</div>
+            <h3>Responsive Websites</h3>
+            <p>
+              Creating websites that adapt smoothly to
+              mobile phones, tablets and desktop screens.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section container" id="skills">
+      <div class="section-heading reveal">
+        <p class="eyebrow">MY TOOLKIT</p>
+        <h2>Skills & <span>Technologies</span></h2>
+        <p class="section-subtitle">
+          The technologies and tools I use to build web experiences.
+        </p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <span class="skill-number">01</span>
+          <h3>Front-End Development</h3>
+          <div class="skill-tags">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>ES6+</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <span class="skill-number">02</span>
+          <h3>Responsive Web Design</h3>
+          <div class="skill-tags">
+            <span>Flexbox</span>
+            <span>CSS Grid</span>
+            <span>Media Queries</span>
+            <span>Mobile-First</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <span class="skill-number">03</span>
+          <h3>JavaScript Development</h3>
+          <div class="skill-tags">
+            <span>DOM</span>
+            <span>Events</span>
+            <span>Form Validation</span>
+            <span>Local Storage</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <span class="skill-number">04</span>
+          <h3>Development Tools</h3>
+          <div class="skill-tags">
+            <span>VS Code</span>
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>Browser DevTools</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">SELECTED CONCEPTS</p>
+          <h2>Featured <span>Projects</span></h2>
+          <p class="section-subtitle">
+            A collection of website concepts created to demonstrate
+            different styles and business ideas.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+
+          <article class="project-card reveal">
+            <div class="project-image">
+              <img
+                src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=80"
+                alt="Skincare products"
+                loading="lazy">
+              <span class="project-label">Concept Project</span>
+            </div>
+            <div class="project-info">
+              <p class="project-category">E-COMMERCE</p>
+              <h3>LUXE — Beauty Store</h3>
+              <p>
+                A modern skincare shopping website concept
+                with a clean and elegant visual style.
+              </p>
+              <span class="project-link">View Concept ↗</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-image">
+              <img
+                src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80"
+                alt="Restaurant interior"
+                loading="lazy">
+              <span class="project-label">Concept Project</span>
+            </div>
+            <div class="project-info">
+              <p class="project-category">RESTAURANT</p>
+              <h3>BITE — Restaurant</h3>
+              <p>
+                A stylish restaurant website concept
+                featuring menu highlights and contact details.
+              </p>
+              <span class="project-link">View Concept ↗</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-image">
+              <img
+                src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
+                alt="Modern luxury home"
+                loading="lazy">
+              <span class="project-label">Concept Project</span>
+            </div>
+            <div class="project-info">
+              <p class="project-category">REAL ESTATE</p>
+              <h3>ESTATE — Properties</h3>
+              <p>
+                A real estate website concept for presenting
+                properties in a clear and elegant way.
+              </p>
+              <span class="project-link">View Concept ↗</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-image">
+              <img
+                src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=900&q=80"
+                alt="Handmade craft workspace"
+                loading="lazy">
+              <span class="project-label">Concept Project</span>
+            </div>
+            <div class="project-info">
+              <p class="project-category">HANDMADE & FOOD</p>
+              <h3>MEN EDEINA</h3>
+              <p>
+                A creative marketplace concept for handmade crafts
+                and homemade food products.
+              </p>
+              <span class="project-link">View Concept ↗</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section container" id="contact">
+      <div class="section-heading reveal">
+        <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+        <h2>Let's Work <span>Together</span></h2>
+        <p class="section-subtitle">
+          Tell me about your idea. I'd love to hear from you.
+        </p>
+      </div>
+
+      <div class="contact-content reveal">
+        <div class="contact-info">
+          <h3>Let's create something great.</h3>
+          <p>
+            Whether you need a new website or want to improve
+            your online presence, let's start a conversation.
+          </p>
+          <div class="contact-detail">
+            <span>LOCATION</span>
+            <p>Aswan, Egypt</p>
+          </div>
+          <div class="contact-detail">
+            <span>CONTACT</span>
+            <p>Available through WhatsApp</p>
+          </div>
+        </div>
+
+        <form id="contactForm" class="contact-form">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required>
+
+          <label for="email">Your Email</label>
+          <input type="email" id="email" placeholder="Enter your email" required>
+
+          <label for="project">Project Type</label>
+          <select id="project" required>
+            <option value="">Choose a project type</option>
+            <option>Business Website</option>
+            <option>Landing Page</option>
+            <option>Personal Portfolio</option>
+            <option>Other</option>
+          </select>
+
+          <label for="message">Your Message</label>
+          <textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+
+          <button type="submit" class="btn primary-btn submit-btn">
+            Send Message →
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <a href="#home" class="logo">Menna<span>.</span></a>
+      <p>Designed & Developed by Menna Nasr</p>
+      <p>© <span id="year"></span> All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
